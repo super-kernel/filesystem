@@ -90,7 +90,7 @@ php bin/read-file.php
 
 ## 文档
 
-开发者文档介绍了如何读取文件、目录、流和内存、一次读取的生命周期，以及每条错误消息，并附有完整示例：[SuperKernel Filesystem](https://github.com/super-kernel/.github/blob/main/docs/components/filesystem.zh-CN.md)。
+开发者文档介绍了如何读取文件、目录、流和内存、一次读取的生命周期，以及每条错误消息，并附有完整示例：[SuperKernel Filesystem](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/filesystem.md)。
 
 ## 许可证
 

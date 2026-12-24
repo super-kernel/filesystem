@@ -90,7 +90,7 @@ It prints:
 
 ## Documentation
 
-The developer documentation describes reading files, directories, streams, and memory, the lifetime of a read, and every error message, with complete examples: [SuperKernel Filesystem](https://github.com/super-kernel/.github/blob/main/docs/components/filesystem.md).
+The developer documentation describes reading files, directories, streams, and memory, the lifetime of a read, and every error message, with complete examples: [SuperKernel Filesystem](https://github.com/super-kernel/.github/blob/main/docs/en/components/filesystem.md).
 
 ## License
 
