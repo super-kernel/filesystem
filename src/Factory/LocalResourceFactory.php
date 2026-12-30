@@ -12,6 +12,9 @@ use SuperKernel\Filesystem\Resource\DirectoryResource;
 use SuperKernel\Filesystem\Resource\FileResource;
 use SuperKernel\Filesystem\Resource\StreamResource;
 
+/**
+ * Creates the bundled resources over the local filesystem and PHP streams.
+ */
 final class LocalResourceFactory implements ResourceFactoryInterface
 {
     public function directory(string $path): ReadableResourceInterface

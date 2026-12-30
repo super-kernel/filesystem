@@ -37,6 +37,11 @@ final readonly class DirectoryResource implements ReadableResourceInterface
         $this->path = ResourceLocation::validate($path, 'Directory path');
     }
 
+    /**
+     * The exception is raised while the result is iterated.
+     *
+     * @throws ResourceReadException When the directory cannot be opened
+     */
     public function read(): iterable
     {
         $handle = @opendir($this->path);

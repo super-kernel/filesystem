@@ -8,6 +8,9 @@ use Closure;
 use SuperKernel\Filesystem\Exception\InvalidResourceConfigurationException;
 use SuperKernel\Filesystem\Model\DirectoryEntry;
 
+/**
+ * Creates readable resources for directories, files, stream URIs, opened streams, and strings in memory.
+ */
 interface ResourceFactoryInterface
 {
     /**
