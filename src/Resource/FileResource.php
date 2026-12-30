@@ -29,6 +29,11 @@ final readonly class FileResource implements ReadableResourceInterface
         $this->stream = StreamResource::fromUri($this->path, $chunkSize);
     }
 
+    /**
+     * The exception is raised while the result is iterated.
+     *
+     * @throws ResourceReadException When the path is not a regular file or cannot be opened or read
+     */
     public function read(): iterable
     {
         if (!is_file($this->path)) {

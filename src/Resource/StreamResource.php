@@ -68,6 +68,11 @@ final readonly class StreamResource implements ReadableResourceInterface
         return new self($opener, $chunkSize, $description);
     }
 
+    /**
+     * The exception is raised while the result is iterated.
+     *
+     * @throws ResourceReadException When the stream cannot be opened or read
+     */
     public function read(): iterable
     {
         try {

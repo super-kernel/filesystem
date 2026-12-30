@@ -6,6 +6,9 @@ namespace SuperKernel\Filesystem\Model;
 
 use SuperKernel\Filesystem\Constants\DirectoryEntryType;
 
+/**
+ * One entry of a directory: its name, its path, and its kind.
+ */
 final readonly class DirectoryEntry
 {
     public function __construct(
