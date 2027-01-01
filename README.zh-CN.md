@@ -55,7 +55,7 @@ foreach ($file->read() as $chunk) {
 运行脚本：
 
 ```bash
-php bin/read-file.php
+skernel php bin/read-file.php
 ```
 
 它会打印：
