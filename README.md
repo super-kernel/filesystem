@@ -55,7 +55,7 @@ foreach ($file->read() as $chunk) {
 Run the script:
 
 ```bash
-php bin/read-file.php
+skernel php bin/read-file.php
 ```
 
 It prints:
